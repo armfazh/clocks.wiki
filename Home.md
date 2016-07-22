@@ -20,4 +20,5 @@ This function measures time, operations per second and clock cycles. It can be u
     oper_second(RANDOM, FUNCTION)
 
 `FUNCTION` is called 10^6 times.
-`FUNCTION` is called `BENCH x BENCH` times, every `BENCH` times the `RANDOM` function is called.
+
+***
