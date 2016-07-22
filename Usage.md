@@ -1,5 +1,5 @@
 #Benchmarking Scripts for C-language
-This set of scripts are intended for measuring the amount of clock cycles spent in a computation. Functions that take only few milliseconds result difficult to compare, instead measuring clock cycles is a better approach. Additionally, comparing between different computers allows to isolate the effects of different clock frequencies.
+This set of scripts is intended for measuring the amount of clock cycles spent in a computation. Functions that take only few milliseconds result difficult to compare, instead measuring clock cycles is a better approach. Additionally, comparing between different computers allows to isolate the effects of different clock frequencies.
 
 ## BENCH Variable
 This is a unsigned variable that must be defined before measuring.
